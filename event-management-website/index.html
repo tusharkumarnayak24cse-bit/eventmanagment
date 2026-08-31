@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eventora | Premium Event Management</title>
+  <meta name="description" content="Discover, plan and book unforgettable events with Eventora." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="#home" class="logo">EVENT<span>ORA</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+    <nav id="nav">
+      <a href="#home">Home</a>
+      <a href="#events">Events</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="#booking" class="nav-cta">Book Tickets</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Premium Events • Ahmedabad</p>
+        <h1>We Create Nights<br><span>You Remember.</span></h1>
+        <p class="hero-copy">
+          Concerts, college events, private celebrations and premium nightlife experiences—
+          planned, promoted and managed from start to finish.
+        </p>
+        <div class="hero-actions">
+          <a href="#events" class="btn btn-primary">Explore Events</a>
+          <a href="#contact" class="btn btn-ghost">Plan Your Event</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>25+</strong><span>Events</span></div>
+          <div><strong>10K+</strong><span>Guests</span></div>
+          <div><strong>15+</strong><span>Partners</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="events">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow dark">Upcoming</p>
+          <h2>Featured Events</h2>
+        </div>
+        <p>Choose your vibe and reserve your spot.</p>
+      </div>
+
+      <div class="event-grid">
+        <article class="event-card">
+          <div class="event-image newyear">
+            <span class="tag">Featured</span>
+            <div class="event-date"><b>31</b><span>DEC</span></div>
+          </div>
+          <div class="event-body">
+            <p class="event-type">New Year • Party</p>
+            <h3>Midnight Ahmedabad 2026</h3>
+            <p>Ahmedabad, Gujarat • 8:00 PM onwards</p>
+            <div class="event-footer">
+              <span>From <strong>₹999</strong></span>
+              <button class="book-event" data-event="Midnight Ahmedabad 2026">Book Now</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="event-card">
+          <div class="event-image concert">
+            <span class="tag">Popular</span>
+            <div class="event-date"><b>14</b><span>NOV</span></div>
+          </div>
+          <div class="event-body">
+            <p class="event-type">Music • Concert</p>
+            <h3>Neon Pulse Live</h3>
+            <p>Ahmedabad, Gujarat • 7:30 PM onwards</p>
+            <div class="event-footer">
+              <span>From <strong>₹699</strong></span>
+              <button class="book-event" data-event="Neon Pulse Live">Book Now</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="event-card">
+          <div class="event-image college">
+            <span class="tag">Student</span>
+            <div class="event-date"><b>22</b><span>OCT</span></div>
+          </div>
+          <div class="event-body">
+            <p class="event-type">College • Festival</p>
+            <h3>Campus Craze 2026</h3>
+            <p>Ahmedabad, Gujarat • 5:00 PM onwards</p>
+            <div class="event-footer">
+              <span>From <strong>₹399</strong></span>
+              <button class="book-event" data-event="Campus Craze 2026">Book Now</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow dark">What we do</p>
+          <h2>Everything Your Event Needs</h2>
+        </div>
+      </div>
+      <div class="service-grid">
+        <div class="service-card"><span>✦</span><h3>Event Planning</h3><p>Concept, budgeting, venue coordination and end-to-end execution.</p></div>
+        <div class="service-card"><span>♫</span><h3>Artist & DJ</h3><p>DJ, artist and performer bookings that match your audience and budget.</p></div>
+        <div class="service-card"><span>◈</span><h3>Production</h3><p>Stage, sound, lights, LED walls and high-impact event production.</p></div>
+        <div class="service-card"><span>↗</span><h3>Marketing</h3><p>Instagram campaigns, influencer promotions and ticket-sales strategy.</p></div>
+      </div>
+    </section>
+
+    <section class="highlight">
+      <div>
+        <p class="eyebrow">31 December 2026</p>
+        <h2>The Countdown Is On.</h2>
+        <p>Get ready for Ahmedabad's premium New Year's Eve celebration.</p>
+      </div>
+      <div class="countdown" id="countdown">
+        <div><strong id="days">00</strong><span>Days</span></div>
+        <div><strong id="hours">00</strong><span>Hours</span></div>
+        <div><strong id="minutes">00</strong><span>Minutes</span></div>
+        <div><strong id="seconds">00</strong><span>Seconds</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="booking">
+      <div class="booking-wrap">
+        <div class="booking-copy">
+          <p class="eyebrow dark">Tickets</p>
+          <h2>Reserve Your Spot</h2>
+          <p>Fill in your details. This demo saves bookings in your browser only.</p>
+          <ul>
+            <li>✓ Instant booking confirmation</li>
+            <li>✓ Single, couple and VIP passes</li>
+            <li>✓ Mobile-friendly form</li>
+          </ul>
+        </div>
+        <form id="bookingForm" class="booking-form">
+          <label>Event
+            <select id="eventName" required>
+              <option value="Midnight Ahmedabad 2026">Midnight Ahmedabad 2026</option>
+              <option value="Neon Pulse Live">Neon Pulse Live</option>
+              <option value="Campus Craze 2026">Campus Craze 2026</option>
+            </select>
+          </label>
+          <div class="two-col">
+            <label>Full Name<input id="fullName" type="text" placeholder="Your name" required></label>
+            <label>Phone<input id="phone" type="tel" placeholder="+91 98765 43210" required></label>
+          </div>
+          <div class="two-col">
+            <label>Pass Type
+              <select id="passType" required>
+                <option value="Single">Single — ₹999</option>
+                <option value="Couple">Couple — ₹1,799</option>
+                <option value="VIP">VIP — ₹2,999</option>
+              </select>
+            </label>
+            <label>Quantity<input id="quantity" type="number" min="1" max="10" value="1" required></label>
+          </div>
+          <label>Email<input id="email" type="email" placeholder="you@example.com" required></label>
+          <button class="btn btn-primary full" type="submit">Confirm Booking</button>
+          <p id="bookingMessage" class="form-message"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="section-head">
+        <div><p class="eyebrow dark">Memories</p><h2>Event Gallery</h2></div>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item g1"><span>Live Concerts</span></div>
+        <div class="gallery-item g2 tall"><span>Nightlife</span></div>
+        <div class="gallery-item g3"><span>Premium Setups</span></div>
+        <div class="gallery-item g4"><span>Big Crowds</span></div>
+        <div class="gallery-item g5"><span>Celebrations</span></div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="about-image"></div>
+      <div class="about-copy">
+        <p class="eyebrow dark">About Eventora</p>
+        <h2>Ideas Into Experiences.</h2>
+        <p>
+          Eventora is a modern event-management brand focused on high-energy events,
+          premium guest experiences and smart promotion. From the first idea to the final
+          spotlight, we manage every detail.
+        </p>
+        <div class="about-points">
+          <div><strong>01</strong><span>Creative concepts</span></div>
+          <div><strong>02</strong><span>Reliable execution</span></div>
+          <div><strong>03</strong><span>Audience-first marketing</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div>
+        <p class="eyebrow">Let's create something</p>
+        <h2>Planning an Event?</h2>
+        <p>Tell us what you have in mind and we’ll help turn it into a complete event plan.</p>
+      </div>
+      <form id="contactForm" class="contact-form">
+        <input type="text" placeholder="Your name" required>
+        <input type="email" placeholder="Email address" required>
+        <input type="tel" placeholder="Phone number" required>
+        <textarea rows="4" placeholder="Tell us about your event..." required></textarea>
+        <button class="btn btn-primary" type="submit">Send Inquiry</button>
+        <p id="contactMessage" class="form-message light"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="#home">EVENT<span>ORA</span></a>
+    <p>Premium Event Management • Ahmedabad, Gujarat</p>
+    <div class="footer-links">
+      <a href="#events">Events</a>
+      <a href="#booking">Tickets</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <p class="copyright">© 2026 Eventora. Demo website.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
