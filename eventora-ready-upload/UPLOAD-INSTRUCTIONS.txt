@@ -1,0 +1,30 @@
+EVENTORA - READY UPLOAD PACKAGE
+
+Option 1: Render
+1. Upload this project to GitHub.
+2. Go to Render.com.
+3. New + -> Web Service.
+4. Connect your GitHub repository.
+5. Build Command: npm install
+6. Start Command: npm start
+7. Deploy.
+
+Option 2: Railway
+1. Upload project to GitHub.
+2. Create a Railway project from the repo.
+3. Railway detects Node automatically.
+4. Start command: npm start.
+
+IMPORTANT:
+- Change ADMIN_EMAIL and ADMIN_PASSWORD in your hosting environment variables.
+- Set a strong JWT_SECRET.
+- Leave Razorpay variables blank for demo mode.
+- Add Razorpay keys later for real payments.
+
+Admin:
+Email: admin@eventora.local
+Password: ChangeThis123!
+
+Local:
+npm install
+npm start
